@@ -7,7 +7,7 @@
       "item": "simulated:iron_handle"
     },
     {
-      "item": "minecraft:red_dye"
+      "tag": "c:dyes/red"
     }
   ],
   "result": {

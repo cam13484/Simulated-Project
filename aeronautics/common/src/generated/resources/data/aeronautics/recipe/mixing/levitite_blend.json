@@ -15,10 +15,10 @@
       "item": "aeronautics:end_stone_powder"
     },
     {
-      "item": "create:zinc_nugget"
+      "tag": "c:nuggets/zinc"
     },
     {
-      "item": "create:zinc_nugget"
+      "tag": "c:nuggets/zinc"
     },
     {
       "type": "neoforge:tag",

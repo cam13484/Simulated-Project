@@ -6,7 +6,7 @@
       "item": "create:brass_casing"
     },
     "S": {
-      "item": "minecraft:stick"
+      "tag": "c:rods/wooden"
     }
   },
   "pattern": [

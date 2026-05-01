@@ -7,7 +7,7 @@
       "item": "simulated:iron_handle"
     },
     {
-      "item": "minecraft:cyan_dye"
+      "tag": "c:dyes/cyan"
     }
   ],
   "result": {

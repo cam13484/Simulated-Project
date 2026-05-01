@@ -7,7 +7,7 @@
       "item": "simulated:iron_handle"
     },
     {
-      "item": "create:copper_nugget"
+      "tag": "c:nuggets/copper"
     }
   ],
   "result": {

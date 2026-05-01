@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "C": {
-      "item": "minecraft:copper_block"
+      "tag": "c:storage_blocks/copper"
     },
     "G": {
       "tag": "c:plates/gold"
